@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "test": "cd src/api && npm test"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
