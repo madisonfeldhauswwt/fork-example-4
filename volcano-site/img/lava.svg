@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="lavaGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6600;stop-opacity:0.3" />
+      <stop offset="50%" style="stop-color:#ff3300;stop-opacity:0.2" />
+      <stop offset="100%" style="stop-color:#cc0000;stop-opacity:0.1" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#lavaGradient)"/>
+  <circle cx="100" cy="100" r="30" fill="#ff6600" opacity="0.2"/>
+  <circle cx="300" cy="200" r="40" fill="#ff3300" opacity="0.15"/>
+  <circle cx="150" cy="300" r="35" fill="#cc0000" opacity="0.2"/>
+  <circle cx="350" cy="350" r="25" fill="#ff6600" opacity="0.1"/>
+</svg>
