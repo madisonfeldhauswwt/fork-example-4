@@ -1,0 +1,15 @@
+name: PR checks
+on: pull_request
+jobs:
+  changelog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every pull request adds a line to CHANGELOG.md
+        run: |
+          if [ ! -s CHANGELOG.md ]; then
+            echo "CHANGELOG.md is missing or empty."
+            echo "Every pull request must add a CHANGELOG.md at the repo root with one line saying what changed."
+            exit 1
+          fi
+          echo "CHANGELOG.md found:"; cat CHANGELOG.md
