@@ -116,6 +116,12 @@ terraform apply -var="project_id=my-project" \
 
 After apply, `terraform output web_url` gives the public URL.
 
+## Fun Facts
+
+- **Three-tier separation** — The frontend, API, and database are completely isolated. The web tier never talks directly to the database; all data flows through the API.
+- **Docker Compose orchestration** — Services start in dependency order: the database waits until healthy before the API connects, and the API is ready before the web frontend boots.
+- **Infrastructure as code** — The same app runs locally in Docker and on Google Cloud Platform using identical application code; only the infrastructure layer changes.
+
 ## Database migrations
 
 Migrations live in `src/db/migrations/` and use [node-pg-migrate](https://salsita.github.io/node-pg-migrate/).
