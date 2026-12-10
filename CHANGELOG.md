@@ -1,0 +1,1 @@
+- Add CONTRIBUTING.md with guidelines for new contributors
