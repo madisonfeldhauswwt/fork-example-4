@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Cat illustration -->
+  <defs>
+    <style>
+      .cat-body { fill: #ff9f4a; stroke: #333; stroke-width: 2; }
+      .cat-detail { fill: #fff; stroke: #333; stroke-width: 1.5; }
+      .cat-feature { fill: #333; }
+      .cat-nose { fill: #ff6b9d; }
+      .cat-whisker { stroke: #333; stroke-width: 1; fill: none; }
+    </style>
+  </defs>
+  
+  <!-- Left ear -->
+  <polygon class="cat-body" points="50,50 60,20 80,45"/>
+  <polygon class="cat-detail" points="60,45 65,30 72,42"/>
+  
+  <!-- Right ear -->
+  <polygon class="cat-body" points="120,45 140,20 150,50"/>
+  <polygon class="cat-detail" points="128,42 135,30 140,45"/>
+  
+  <!-- Head -->
+  <circle class="cat-body" cx="100" cy="80" r="45"/>
+  
+  <!-- Eyes -->
+  <ellipse class="cat-detail" cx="85" cy="75" rx="10" ry="14"/>
+  <ellipse class="cat-detail" cx="115" cy="75" rx="10" ry="14"/>
+  <ellipse class="cat-feature" cx="85" cy="77" rx="5" ry="8"/>
+  <ellipse class="cat-feature" cx="115" cy="77" rx="5" ry="8"/>
+  <ellipse fill="#fff" cx="83" cy="73" rx="2" ry="3"/>
+  <ellipse fill="#fff" cx="113" cy="73" rx="2" ry="3"/>
+  
+  <!-- Nose -->
+  <polygon class="cat-nose" points="100,88 97,93 103,93"/>
+  
+  <!-- Mouth -->
+  <path class="cat-whisker" d="M 100,93 L 100,98"/>
+  <path class="cat-whisker" d="M 100,98 Q 92,102 88,100"/>
+  <path class="cat-whisker" d="M 100,98 Q 108,102 112,100"/>
+  
+  <!-- Whiskers left -->
+  <line class="cat-whisker" x1="70" y1="80" x2="45" y2="75"/>
+  <line class="cat-whisker" x1="70" y1="85" x2="45" y2="85"/>
+  <line class="cat-whisker" x1="70" y1="90" x2="45" y2="95"/>
+  
+  <!-- Whiskers right -->
+  <line class="cat-whisker" x1="130" y1="80" x2="155" y2="75"/>
+  <line class="cat-whisker" x1="130" y1="85" x2="155" y2="85"/>
+  <line class="cat-whisker" x1="130" y1="90" x2="155" y2="95"/>
+  
+  <!-- Body -->
+  <ellipse class="cat-body" cx="100" cy="145" rx="35" ry="40"/>
+  
+  <!-- Front legs -->
+  <rect class="cat-body" x="75" y="165" width="12" height="30" rx="6"/>
+  <rect class="cat-body" x="113" y="165" width="12" height="30" rx="6"/>
+  
+  <!-- Tail -->
+  <path class="cat-body" d="M 65,150 Q 40,140 35,120 Q 32,110 38,105" stroke-linecap="round"/>
+</svg>
