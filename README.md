@@ -130,3 +130,9 @@ DATABASE_URL=postgres://app:app@localhost:5432/app npx node-pg-migrate down
 ```
 
 When running via Docker Compose the `migrate` service handles this automatically on startup.
+
+## Fun Facts
+
+- This project uses **Docker Compose** to orchestrate multiple services, making it easy to run a full three-tier stack locally without installing PostgreSQL, Node.js, or other dependencies separately.
+- The **API is internal-only** by design — all traffic from the browser goes through the Next.js frontend, which acts as a secure gateway to the Express backend.
+- **Terraform** lets you deploy the exact same application to Google Cloud Platform with a single command, turning your local Docker setup into a production-ready cloud infrastructure.
